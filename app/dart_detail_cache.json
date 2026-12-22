@@ -25247,9 +25247,9 @@
       "rcept_no": "20261221000089",
       "corp_code": "01871140",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:00.006670+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25257,9 +25257,9 @@
       "rcept_no": "20261218000497",
       "corp_code": "00118345",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:00.940134+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25280,9 +25280,9 @@
       "rcept_no": "20261218000486",
       "corp_code": "00766106",
       "disclosure_type": "전환사채권발행결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:01.777224+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25290,9 +25290,9 @@
       "rcept_no": "20261218000469",
       "corp_code": "00626011",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:02.634978+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25300,9 +25300,9 @@
       "rcept_no": "20261218000412",
       "corp_code": "01147487",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:05.005175+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25310,9 +25310,9 @@
       "rcept_no": "20261218000405",
       "corp_code": "00545734",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:05.738062+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25320,9 +25320,9 @@
       "rcept_no": "20261218000399",
       "corp_code": "01409095",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:06.651029+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25356,9 +25356,9 @@
       "rcept_no": "20261218000402",
       "corp_code": "00618410",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:09.093589+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25366,9 +25366,9 @@
       "rcept_no": "20261218000377",
       "corp_code": "00104786",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:09.802330+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25389,9 +25389,9 @@
       "rcept_no": "20261218000350",
       "corp_code": "01849451",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:10.635479+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25399,9 +25399,9 @@
       "rcept_no": "20261218000293",
       "corp_code": "00543204",
       "disclosure_type": "전환사채권발행결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:11.354763+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25409,9 +25409,9 @@
       "rcept_no": "20261218000282",
       "corp_code": "00122825",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:12.056899+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25419,9 +25419,9 @@
       "rcept_no": "20261218000243",
       "corp_code": "01243161",
       "disclosure_type": "유상증자결정",
-      "status": "pending_retry",
-      "fetched_at": null,
-      "retries": 1,
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:12.747056+00:00",
+      "retries": 2,
       "last_error": "fetch_failed",
       "data": null
     },
@@ -25429,11 +25429,311 @@
       "rcept_no": "20261218000237",
       "corp_code": "00615723",
       "disclosure_type": "유상증자결정",
+      "status": "resolved_unknown",
+      "fetched_at": "2026-12-22T06:05:13.847734+00:00",
+      "retries": 2,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261222000335": {
+      "rcept_no": "20261222000335",
+      "corp_code": "00120872",
+      "disclosure_type": "자기주식취득결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:05:16.796767+00:00",
+      "retries": 0,
+      "data": {
+        "aqexpd_bgd": "2026-12-23",
+        "aqexpd_edd": "2027-03-22"
+      }
+    },
+    "20261222000257": {
+      "rcept_no": "20261222000257",
+      "corp_code": "00355380",
+      "disclosure_type": "자기주식취득결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:05:17.490199+00:00",
+      "retries": 0,
+      "data": {
+        "aqexpd_bgd": "2026-12-23",
+        "aqexpd_edd": "2027-03-22"
+      }
+    },
+    "20261222000185": {
+      "rcept_no": "20261222000185",
+      "corp_code": "01085442",
+      "disclosure_type": "유상증자결정",
       "status": "pending_retry",
       "fetched_at": null,
       "retries": 1,
       "last_error": "fetch_failed",
       "data": null
+    },
+    "20261222000183": {
+      "rcept_no": "20261222000183",
+      "corp_code": "01085442",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261222000164": {
+      "rcept_no": "20261222000164",
+      "corp_code": "01050862",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261222000092": {
+      "rcept_no": "20261222000092",
+      "corp_code": "01895788",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261222000001": {
+      "rcept_no": "20261222000001",
+      "corp_code": "00145668",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000398": {
+      "rcept_no": "20261221000398",
+      "corp_code": "01409095",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000397": {
+      "rcept_no": "20261221000397",
+      "corp_code": "01228515",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000395": {
+      "rcept_no": "20261221000395",
+      "corp_code": "01228515",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000389": {
+      "rcept_no": "20261221000389",
+      "corp_code": "00618410",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000394": {
+      "rcept_no": "20261221000394",
+      "corp_code": "00978075",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000391": {
+      "rcept_no": "20261221000391",
+      "corp_code": "00843900",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000383": {
+      "rcept_no": "20261221000383",
+      "corp_code": "00876209",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000379": {
+      "rcept_no": "20261221000379",
+      "corp_code": "01015160",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:01.512689+00:00",
+      "retries": 0,
+      "data": {
+        "pymd": "2027-01-05",
+        "cvrqpd_bgd": "2028-01-05",
+        "cvrqpd_edd": "2056-12-05"
+      }
+    },
+    "20261221000365": {
+      "rcept_no": "20261221000365",
+      "corp_code": "01015160",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:02.621684+00:00",
+      "retries": 0,
+      "data": {
+        "pymd": "2026-12-29",
+        "cvrqpd_bgd": "2027-12-29",
+        "cvrqpd_edd": "2056-11-29"
+      }
+    },
+    "20261221000337": {
+      "rcept_no": "20261221000337",
+      "corp_code": "01596920",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:03.331305+00:00",
+      "retries": 0,
+      "data": {
+        "pymd": "2027-01-20",
+        "cvrqpd_bgd": "2028-01-20",
+        "cvrqpd_edd": "2031-12-20"
+      }
+    },
+    "20261221000298": {
+      "rcept_no": "20261221000298",
+      "corp_code": "00104120",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000280": {
+      "rcept_no": "20261221000280",
+      "corp_code": "01512575",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000255": {
+      "rcept_no": "20261221000255",
+      "corp_code": "01397903",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000212": {
+      "rcept_no": "20261221000212",
+      "corp_code": "01588189",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000210": {
+      "rcept_no": "20261221000210",
+      "corp_code": "01588189",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000224": {
+      "rcept_no": "20261221000224",
+      "corp_code": "00626011",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000192": {
+      "rcept_no": "20261221000192",
+      "corp_code": "01693922",
+      "disclosure_type": "유상증자결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000149": {
+      "rcept_no": "20261221000149",
+      "corp_code": "00152260",
+      "disclosure_type": "자기주식취득결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:31.200967+00:00",
+      "retries": 0,
+      "data": {
+        "aqexpd_bgd": "2026-12-22",
+        "aqexpd_edd": "2027-03-21"
+      }
+    },
+    "20261221000155": {
+      "rcept_no": "20261221000155",
+      "corp_code": "00997812",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:32.074141+00:00",
+      "retries": 0,
+      "data": {
+        "pymd": "2026-12-29",
+        "cvrqpd_bgd": "2027-12-29",
+        "cvrqpd_edd": "2031-11-29"
+      }
+    },
+    "20261221000137": {
+      "rcept_no": "20261221000137",
+      "corp_code": "00417167",
+      "disclosure_type": "전환사채권발행결정",
+      "status": "pending_retry",
+      "fetched_at": null,
+      "retries": 1,
+      "last_error": "fetch_failed",
+      "data": null
+    },
+    "20261221000135": {
+      "rcept_no": "20261221000135",
+      "corp_code": "00317681",
+      "disclosure_type": "자기주식취득결정",
+      "status": "resolved",
+      "fetched_at": "2026-12-22T06:06:37.435657+00:00",
+      "retries": 0,
+      "data": {
+        "aqexpd_bgd": "2026-12-22",
+        "aqexpd_edd": "2027-01-11"
+      }
     }
   },
   "face_value_by_corp": {}
